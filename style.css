@@ -1,0 +1,29 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.img {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.separation {
+    margin-top: 1rem;
+    border-top: 2px solid #CED4DA;
+    margin-bottom: 1rem;
+}
+
+.validate{
+    color: white;
+    background-color: #03a9f4;
+    display: flex;
+    justify-content: center;
+}
